@@ -2,7 +2,7 @@
   "model": "BAAI/bge-m3",
   "model_url": "https://huggingface.co/BAAI/bge-m3",
   "embedding_size": 1024,
-  "chunks": 2857,
+  "chunks": 2858,
   "device": "cuda",
-  "seconds": 66.28
+  "seconds": 70.07
 }
